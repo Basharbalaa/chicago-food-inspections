@@ -10,3 +10,4 @@ Violations is missing in 28% of rows (mostly Passes and no-entry cases). Latitud
 Around 2018, the split between Pass and Pass w/ Conditions changed a lot, but Fail stayed near 19%. On the line graph it shows both Pass and Pass w/ Conditions crosses each other.
 ### Surprise 2: 
 My first download was cut off by a server error, which I found by looking at the last rows. Also, 840 rows have a license number of 0, and the latest months of 2026 may be incomplete.
+<img width="567" height="455" alt="image" src="https://github.com/user-attachments/assets/4474d597-b6e9-48c7-86c9-13f326cc83f1" />
