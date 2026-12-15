@@ -26,7 +26,6 @@ About 74% of the test inspections pass, so always guessing "pass" is right 74% o
 - **SUMMARY.md**: a one-page summary in plain words.
 - **REPORT.md**: the full report, with every decision, the reasons for it, and the limits.
 - **Notebooks, in order:** 01 first look at the data, 02 cleaning and the target, 03 time split and first models, 04 history features and the final test, 05 map by ZIP code.
-- **fail_rate_by_zip.png**: the map of fail rates by ZIP code.
  
 ## Limits
 - The models are only moderately accurate. Even in the riskiest group, more than half of the inspections pass.
